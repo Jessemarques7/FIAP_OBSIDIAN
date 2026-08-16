@@ -1,0 +1,8 @@
+[[2ESO - Fase 1 - Cap08 - Listas Lineares Pilhas e Filas em Java]]
+[[2ESO - Fase 02 - 05 - Laboratorio de Listas Lineares, Pilhas e Filas.docx_RevFinal]]
+[[2ESO - Fase 02 - 06 - Codigo e seus algoritmos recursivos.docx_RevFinal]]
+[[2ESO - Fase 02 - 07 - Estrutura de Dados do tipo arvore.docx_RevFinal]]
+[[2ESOR - Fase 03 - Cap 03 - Alta performance no código com algoritmo de busca.docx_RevFinal]]
+[[2ESO - Fase 04 - Cap 03 - Analise de Complexidade.docx_RevFinal]]
+[[2ESO - Fase 05 - 06 - Algoritmos de Ordenacao.docx_RevFinal]]
+[[2ESO - Fase 06 - 03 - Desafio com Grafos.docx_RevFinal]]

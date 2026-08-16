@@ -1,0 +1,6 @@
+[[2ESOR - Fase 03 - Cap 04 - Entendendo a ciencia de dados.docx_RevFinal]]
+[[2ESO - Fase 04 - Cap 10 - Linguagem R e sua especialidade.docx_RevFinal]]
+[[2ESO - Fase 05 - 02 - Aprofundando os conhecimentos.docx_RevFinal]]
+[[2ESO - Fase 06 - 04 - Analises e regressoes.docx_RevFinal]]
+[[2ESO - Fase 07 - Cap02 - Introducao as analises..docx_RevFinal]]
+[[2ESO - Fase 07 - Cap03 - Analise Preditiva.docx_RevFinal]]

@@ -1,0 +1,5 @@
+[[3ESO - Fase 01 - 03 - Processos de tomada]]
+[[3ESO - Fase 03 - 07 - Ferramentas_Power BI]]
+[[3ESO - Fase 03 - 08 - Ferramentas Tableau]]
+[[3ESO - Fase 04 - 11 - Testes sem sofrimento]]
+[[3ESO - Fase 05 - 08 - Automacao de testes_atualizado]]
